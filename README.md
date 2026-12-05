@@ -32,6 +32,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
