@@ -12,6 +12,7 @@
 | [1882-process-tasks-using-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1882-process-tasks-using-servers) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -32,6 +33,7 @@
 | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -55,6 +57,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3934-smallest-unique-subarray) |
