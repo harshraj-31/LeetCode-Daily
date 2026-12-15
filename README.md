@@ -10,6 +10,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1882-process-tasks-using-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2256-minimum-average-difference) |
@@ -77,11 +78,13 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -90,6 +93,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Counting
 |  |
