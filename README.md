@@ -23,6 +23,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3689-maximum-total-subarray-value-i](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3689-maximum-total-subarray-value-i) |
 | [3693-climbing-stairs-ii](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3693-climbing-stairs-ii) |
+| [3842-toggle-light-bulbs](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -39,6 +40,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -57,6 +59,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2747-count-zero-request-servers) |
+| [3842-toggle-light-bulbs](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +67,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/harshraj-31/LeetCode-Daily/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3842-toggle-light-bulbs](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
