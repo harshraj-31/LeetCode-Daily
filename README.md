@@ -214,4 +214,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
