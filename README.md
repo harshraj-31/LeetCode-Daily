@@ -51,6 +51,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/harshraj-31/LeetCode-Daily/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/harshraj-31/LeetCode-Daily/tree/master/3934-smallest-unique-subarray) |
@@ -218,4 +219,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/harshraj-31/LeetCode-Daily/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/harshraj-31/LeetCode-Daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
